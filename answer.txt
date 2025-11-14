@@ -1,0 +1,27 @@
+1. Запишите полный путь к вашей текущей директории.
+/c/Users/darja/OneDrive/Desktop/os-tasks-3/unix_practice
+
+1.2 6
+
+1.3 presentation.txt  report_feb.txt  report_jan.txt
+
+
+2.1  Отчёт за январь 2024
+Отчёт за февраль 2024
+
+2.2 Error: sample error
+
+
+3.1 mkdir -p Practice/Week1/Day1
+
+3.2 archive_me.txt  Documents/  file2.txt           Learning/       MyProjects/        Pictures/  task1.txt  task4.txt  TestFiles/
+Backup/         Downloads/  file3.txt           Music/          old_file_2020.txt  Practice/  task2.txt  task5.txt  Videos/      
+Desktop/        file1.txt   important_file.txt  MyFirstFolder/  old_file_2021.txt  Projects/  task3.txt  test.txt
+
+3.3 archive_me.txt  Documents/  important_file.txt  MyProjects/        Pictures/  task4.txt   Videos/
+Backup/         Downloads/  Learning/           old_file_2020.txt  Projects/  task5.txt
+Desktop/        file3.txt   Music/              old_file_2021.txt  task3.txt  TestFiles/
+
+4.1 $ ls Backup/
+homework.txt  math_notes.txt  physics_notes.txt
+

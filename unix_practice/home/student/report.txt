@@ -1,0 +1,6 @@
+total 0
+drwxr-xr-x 1 darja 197609 0 Nov 14 14:32 Learning/
+drwxr-xr-x 1 darja 197609 0 Nov 14 14:32 Python/
+drwxr-xr-x 1 darja 197609 0 Nov 14 14:32 Website/
+drwxr-xr-x 1 darja 197609 0 Nov 14 14:41 Website_Old/
+13
